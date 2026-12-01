@@ -19,7 +19,7 @@ Hangyi Kuang\*, Chengzhi Wang\*, Yefei He, Weijie Wang, Yuke Zhao, Zhuokun Chen,
 
 
 - **Any Time, Any Space: A World-State-Centric Framework for Agentic Video Generation**  
-Weijie Wang\*, Haomin Zhang\*, Ye Li, Akide Liu, Zeyu Zhang, Haoyu Zhao, Yefei He, Donny Y. Chen, Feng Chen, Bohan Zhuang  
+Weijie Wang\*, Haomin Zhang\*, Ye Li\*, Akide Liu, Zeyu Zhang, Haoyu Zhao, Yefei He, Donny Y. Chen, Feng Chen, Bohan Zhuang  
 \[[Paper](https://huggingface.co/papers/2610.20571)\]\[[Project Page](https://lhmd.top/atas/)\]\[[Code](https://github.com/ziplab/ATAS)\]
 
 
