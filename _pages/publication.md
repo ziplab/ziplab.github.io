@@ -10,7 +10,19 @@ author_profile: true
 
 - **FlashQLA: Efficient Context Parallelism for Gated DeltaNet**    
 Xi Lin\*, Chengruidong Zhang\*, Huiqiang Jiang, Xiao Li, Zekun Wang, Junda Feng, Yunfei Mao, Siqi Zhang, Siyu Wang, Man Yuan, Rui Men, Bo Zheng, Dayiheng Liu, Bohan Zhuang, Jianwei Zhang   
-\[[Paper](https://arxiv.org/abs/2611.32039)\]\[[Blog](https://qwen.ai/blog?id=flashqla)\]\[[Code](https://github.com/QwenLM/FlashQLA)\]\[[Zhihu](https://zhuanlan.zhihu.com/p/2032257808285028740)\]  
+\[[Paper](https://arxiv.org/abs/2611.32039)\]\[[Blog](https://qwen.ai/blog?id=flashqla)\]\[[Code](https://github.com/QwenLM/FlashQLA)\]\[[Zhihu](https://zhuanlan.zhihu.com/p/2032257808285028740)\]
+
+
+- **WorldOlympiad 2.0: Evaluating Embodied World Models with a Self-Evolving Agent Harness and Continuous Action Evaluation**  
+Chengzhi Wang\*, Yuke Zhao\*, Zanyang Huang, Zeyu Zhang, Shiyuan Zhang, Weijie Wang, Akide Liu, Jiasheng Tang, Yinghao Yu, Bohan Zhuang  
+\[[Paper](https://arxiv.org/abs/2611.41757)\]\[[Project Page](https://alibaba-damo-academy.github.io/WorldOlympiad/#v2)\]\[[Code](https://github.com/alibaba-damo-academy/WorldOlympiad/tree/v2)\]\[[Leaderboard](https://alibaba-damo-academy.github.io/WorldOlympiad/#v2-leaderboard)\]
+
+
+
+- **Freehand: The Bitter Lesson Comes to Agent Harnesses**  
+Zezi Zeng, Yuke Zhao, Muzhao Tian, Yifan Yang, Qi Dai, Bei Liu, Kai Qiu, Bohan Zhuang, Jihua Zhu, Chong Luo  
+\[[Paper](https://arxiv.org/abs/2612.02442)\]\[[Project Page](https://microsoft.github.io/FreeHand/)\]\[[Code](https://github.com/microsoft/FreeHand)\]
+
 
 
 - **History Forcing: Distilling History-Dependent Continuations for Long-Horizon Video World Models**  
@@ -99,9 +111,12 @@ Bowen Cui\*, Weijie Wang\*, Zeyu Zhang, Yefei He, Mingda Lin, Haoyu Zhao, Yuanyu
 \[[Paper](https://alexandertsui.github.io/block3d/assets/papers/block3d.pdf)\]\[[Project Page](https://alexandertsui.github.io/block3d/)\]\[[GitHub](https://github.com/ziplab/Block3D)\]
 
 
+
+## 2027
+
 - **ZipTok3D: High-Fidelity 3D Tokenization with Compact Token Prefixes**  
 Mingda Lin\*, Weijie Wang\*, Zeyu Zhang, Bowen Cui, Yefei He, Haoyu Zhao, Yuanyu He, Donny Y. Chen, Feng Chen, Bohan Zhuang
-\[[Paper](https://arxiv.org/abs/2609.01740)\]\[[Project Page](https://forthloth.github.io/ziptok3d/)\]\[[GitHub](https://github.com/ziplab/ZipTok3D)\]
+\[[Paper](https://arxiv.org/abs/2609.01740)\]\[[Project Page](https://forthloth.github.io/ziptok3d/)\]\[[GitHub](https://github.com/ziplab/ZipTok3D)\]  **AAAI 2027**
 
 
 
