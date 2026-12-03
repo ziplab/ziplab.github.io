@@ -115,7 +115,7 @@ Bowen Cui\*, Weijie Wang\*, Zeyu Zhang, Yefei He, Mingda Lin, Haoyu Zhao, Yuanyu
 ## 2027
 
 - **ZipTok3D: High-Fidelity 3D Tokenization with Compact Token Prefixes**  
-Mingda Lin\*, Weijie Wang\*, Zeyu Zhang, Bowen Cui, Yefei He, Haoyu Zhao, Yuanyu He, Donny Y. Chen, Feng Chen, Bohan Zhuang
+Mingda Lin\*, Weijie Wang\*, Zeyu Zhang, Bowen Cui, Yefei He, Haoyu Zhao, Yuanyu He, Donny Y. Chen, Feng Chen, Bohan Zhuang  
 \[[Paper](https://arxiv.org/abs/2609.01740)\]\[[Project Page](https://forthloth.github.io/ziptok3d/)\]\[[GitHub](https://github.com/ziplab/ZipTok3D)\]  **AAAI 2027**
 
 
