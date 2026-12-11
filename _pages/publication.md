@@ -13,21 +13,30 @@ Xi Lin\*, Chengruidong Zhang\*, Huiqiang Jiang, Xiao Li, Zekun Wang, Junda Feng,
 \[[Paper](https://arxiv.org/abs/2611.32039)\]\[[Blog](https://qwen.ai/blog?id=flashqla)\]\[[Code](https://github.com/QwenLM/FlashQLA)\]\[[Zhihu](https://zhuanlan.zhihu.com/p/2032257808285028740)\]
 
 
-- **WorldOlympiad 2.0: Evaluating Embodied World Models with a Self-Evolving Agent Harness and Continuous Action Evaluation**  
-Chengzhi Wang\*, Yuke Zhao\*, Zanyang Huang, Zeyu Zhang, Shiyuan Zhang, Weijie Wang, Akide Liu, Jiasheng Tang, Yinghao Yu, Bohan Zhuang  
-\[[Paper](https://arxiv.org/abs/2611.41757)\]\[[Project Page](https://alibaba-damo-academy.github.io/WorldOlympiad/#v2)\]\[[Code](https://github.com/alibaba-damo-academy/WorldOlympiad/tree/v2)\]\[[Leaderboard](https://alibaba-damo-academy.github.io/WorldOlympiad/#v2-leaderboard)\]
-
-
-
 - **Freehand: The Bitter Lesson Comes to Agent Harnesses**  
 Zezi Zeng, Yuke Zhao, Muzhao Tian, Yifan Yang, Qi Dai, Bei Liu, Kai Qiu, Bohan Zhuang, Jihua Zhu, Chong Luo  
 \[[Paper](https://arxiv.org/abs/2612.02442)\]\[[Project Page](https://microsoft.github.io/FreeHand/)\]\[[Code](https://github.com/microsoft/FreeHand)\]
 
 
+- **MiniMax Sparse Attention**  
+Xunhao Lai, Weiqi Xu, Yufeng Yang, Qiaorui Chen, Yang Xu, Lunbin Zeng, Xiaolong Li, Haohai Sun, Haichao Zhu, Vito Zhang, Jinkai Hu, Jiayao Li, Rui Gao, Zekun Li, Songquan Zhu, Jingkai Zhou, Pengyu Zhao  
+\[[Paper](https://arxiv.org/abs/2606.13392)\]\[[Code](https://github.com/MiniMax-AI/MSA)\]\[[HuggingFace](https://huggingface.co/MiniMaxAI/MiniMax-M3)\]  
+  
+
+- **MiniMax Sparse Attention 2: Hardware-Efficient Long-Context Modeling at Frontier Scale**  
+Xunhao Lai, Vito Zhang, Yufeng Yang, Weiqi Xu, Xiaoyu He, Xiaolong Li, Yanxi Wu, Haichao Zhu, Qingliang Zhang, Da Chen, Zihang Ma, Xingyi Han, Yulong Ao, Songquan Zhu, Jinkai Hu, Zhaowu Pan, Zekun Li, Jiayao Li, Ziyao Ren, Simin Xiong, Jingkai Zhou, Haohai Sun, Pengyu Zhao  
+\[[Paper](https://arxiv.org/abs/2612.07395)\]  
+
 
 - **History Forcing: Distilling History-Dependent Continuations for Long-Horizon Video World Models**  
 Hangyi Kuang\*, Chengzhi Wang\*, Yefei He, Weijie Wang, Yuke Zhao, Zhuokun Chen, Zisu Huang, Yifan Yang, Xiaoxuan He, Feng Chen, Bohan Zhuang  
 \[[Paper](https://arxiv.org/abs/2611.02782)\]\[[Project Page](https://ziplab.co/History-Forcing-Project-Page/)\]\[[Code](https://github.com/ziplab/History-Forcing)\]
+
+
+- **WorldOlympiad 2.0: Evaluating Embodied World Models with a Self-Evolving Agent Harness and Continuous Action Evaluation**  
+Chengzhi Wang\*, Yuke Zhao\*, Zanyang Huang, Zeyu Zhang, Shiyuan Zhang, Weijie Wang, Akide Liu, Jiasheng Tang, Yinghao Yu, Bohan Zhuang  
+\[[Paper](https://arxiv.org/abs/2611.41757)\]\[[Project Page](https://alibaba-damo-academy.github.io/WorldOlympiad/#v2)\]\[[Code](https://github.com/alibaba-damo-academy/WorldOlympiad/tree/v2)\]\[[Leaderboard](https://alibaba-damo-academy.github.io/WorldOlympiad/#v2-leaderboard)\]
+
 
 
 - **Any Time, Any Space: A World-State-Centric Framework for Agentic Video Generation**  
@@ -105,10 +114,6 @@ Weijie Wang\*, Zimu Li\*, Jinchuan Shi, Zeyu Zhang, Botao Ye, Marc Pollefeys, Do
 Weijie Wang\*, Qihang Cao\*, Sensen Gao\*, Donny Y. Chen, Haofei Xu, Wenjing Bian, Songyou Peng, Tat-Jen Cham, Chuanxia Zheng, Andreas Geiger, Jianfei Cai, Jia-Wang Bian, Bohan Zhuang  
 \[[Paper](https://huggingface.co/papers/2604.14025)\]\[[Project Page](https://ff3d-survey.github.io)\]\[[GitHub](https://github.com/ziplab/Awesome-Feed-Forward-3D)\]
 
-
-- **Block3D: Efficient Text-to-3D Generation via Block-Wise Diffusion**  
-Bowen Cui\*, Weijie Wang\*, Zeyu Zhang, Yefei He, Mingda Lin, Haoyu Zhao, Yuanyu He, Donny Y. Chen, Feng Chen, Bohan Zhuang  
-\[[Paper](https://alexandertsui.github.io/block3d/assets/papers/block3d.pdf)\]\[[Project Page](https://alexandertsui.github.io/block3d/)\]\[[GitHub](https://github.com/ziplab/Block3D)\]
 
 
 
