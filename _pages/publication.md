@@ -33,33 +33,21 @@ Hangyi Kuang\*, Chengzhi Wang\*, Yefei He, Weijie Wang, Yuke Zhao, Zhuokun Chen,
 \[[Paper](https://arxiv.org/abs/2611.02782)\]\[[Project Page](https://ziplab.co/History-Forcing-Project-Page/)\]\[[Code](https://github.com/ziplab/History-Forcing)\]
 
 
+
+- **WorldAttention: An Efficient Attention Architecture for Interactive Video World Models**     
+Zeyu Zhang\*, Jinyuan Mao\*, Dakai An, Wangbo Zhao, Hanfeng Lu, Jiasheng Tang, Yinghao Yu, Wei Wang, Bohan Zhuang   
+\[[Paper](https://arxiv.org/abs/2609.34606)\]\[[Project Page](https://alibaba-damo-academy.github.io/WorldAttention/)\]\[[Code](https://github.com/alibaba-damo-academy/WorldAttention)\]
+
+
 - **WorldOlympiad 2.0: Evaluating Embodied World Models with a Self-Evolving Agent Harness and Continuous Action Evaluation**  
 Chengzhi Wang\*, Yuke Zhao\*, Zanyang Huang, Zeyu Zhang, Shiyuan Zhang, Weijie Wang, Akide Liu, Jiasheng Tang, Yinghao Yu, Bohan Zhuang  
 \[[Paper](https://arxiv.org/abs/2611.41757)\]\[[Project Page](https://alibaba-damo-academy.github.io/WorldOlympiad/#v2)\]\[[Code](https://github.com/alibaba-damo-academy/WorldOlympiad/tree/v2)\]\[[Leaderboard](https://alibaba-damo-academy.github.io/WorldOlympiad/#v2-leaderboard)\]
 
 
 
-- **Any Time, Any Space: A World-State-Centric Framework for Agentic Video Generation**  
-Weijie Wang\*, Haomin Zhang\*, Ye Li\*, Akide Liu, Zeyu Zhang, Haoyu Zhao, Yefei He, Donny Y. Chen, Feng Chen, Bohan Zhuang  
-\[[Paper](https://huggingface.co/papers/2610.20571)\]\[[Project Page](https://lhmd.top/atas/)\]\[[Code](https://github.com/ziplab/ATAS)\]
-
-
-
-- **HLA: Expressive Hybrid Linear Attention via Chunk-Wise Dynamic Mixing**    
-Zhuokun Chen, Feng Chen, Xi Lin, Xiyu Wu, Jiahao He, Jianfei Cai, Bohan Zhuang       
-\[[Paper](https://arxiv.org/abs/2610.05842)\]\[[Project Page](https://caesarhhh.github.io/hla/)\]\[[Code](https://github.com/Caesarhhh/HLA_)\]
-
-
-
-- **HLA-WM: Hybrid Linear Attention for Long-Horizon Video World Models**   
-Zhuokun Chen, Feng Chen, Xi Lin, Xiyu Wu, Jiahao He, Jianfei Cai, Bohan Zhuang  
-\[[Paper](https://arxiv.org/abs/2610.05739)\]\[[Project Page](https://caesarhhh.github.io/hla-wm/)\]\[[Code](https://github.com/Caesarhhh/HLA_)\]
-
-
-
-- **WorldAttention: An Efficient Attention Architecture for Interactive Video World Models**     
-Zeyu Zhang\*, Jinyuan Mao\*, Dakai An, Wangbo Zhao, Hanfeng Lu, Jiasheng Tang, Yinghao Yu, Wei Wang, Bohan Zhuang   
-\[[Paper](https://arxiv.org/abs/2609.34606)\]\[[Project Page](https://alibaba-damo-academy.github.io/WorldAttention/)\]\[[Code](https://github.com/alibaba-damo-academy/WorldAttention)\]
+- **Inferix: A Block-Diffusion based Next-Generation Inference Engine for World Simulation**  
+Inferix Team: Tianyu Feng, Yizeng Han, Jiahao He, Yuanyu He, Xi Lin, Teng Liu, Hanfeng Lu, Jiasheng Tang, Wei Wang, Zhiyuan Wang, Jichao Wu, Mingyang Yang, Yinghao Yu, Zeyu Zhang, Bohan Zhuang  
+\[[Paper](https://arxiv.org/abs/2511.20714)\]\[[Code](https://github.com/alibaba-damo-academy/Inferix)\]\[[HuggingFace](https://huggingface.co/papers/2511.20714)\]
 
 
 - **MixTok: Adaptive Visual Tokenization with Global 1D Tokens and Sparse 2D Refinement**  
@@ -68,45 +56,9 @@ Chenge Li, Yefei He, Xinyu Liu, Feng Chen, Hong Zhou, Bohan Zhuang
 
 
 
-- **K-Forcing: Joint Next-K-Token Decoding via Push-Forward Language Modeling**   
-Zhiwei Tang\*, Yuanyu He\*, Yizheng Han, Wangbo Zhao, Jiasheng Tang, Fan Wang, Bohan Zhuang    
-\[[Paper](https://arxiv.org/abs/2606.10820)\]\[[Code](https://github.com/alibaba-damo-academy/K-Forcing)\]\[[HuggingFace](https://huggingface.co/zwave/K-Forcing)\]  
-
-
-- **WorldOlympiad: Can Your World Model Survive a Triathlon?**  
-Yuke Zhao\*, Wangbo Zhao\*, Weijie Wang\*, Zeyu Zhang\*, Dakai An, Akide Liu, Yinghao Yu, Jiasheng Tang, Fan Wang, Wei Wang, Bohan Zhuang  
-\[[Paper](https://arxiv.org/abs/2606.11129)\]\[[Project Page](https://alibaba-damo-academy.github.io/WorldOlympiad/)\]\[[Code](https://github.com/alibaba-damo-academy/WorldOlympiad)\]\[[HuggingFace](https://huggingface.co/papers/2606.11129)\]
-
-
-
-- **Latent Spatial Memory for Video World Models**  
-Weijie Wang\*, Haoyu Zhao\*, Yifan Yang, Feng Chen, Zeyu Zhang, Yefei He, Zicheng Duan, Donny Y. Chen, Yuqing Yang, Bohan Zhuang  
-\[[Paper](https://arxiv.org/abs/2606.09828)\]\[[Project Page](https://microsoft.github.io/LatentSpatialMemory/)\]\[[Code](https://github.com/microsoft/LatentSpatialMemory)\]\[[HuggingFace](https://huggingface.co/papers/2606.09828)\]
-
-
-- **Inferix: A Block-Diffusion based Next-Generation Inference Engine for World Simulation**  
-Inferix Team: Tianyu Feng, Yizeng Han, Jiahao He, Yuanyu He, Xi Lin, Teng Liu, Hanfeng Lu, Jiasheng Tang, Wei Wang, Zhiyuan Wang, Jichao Wu, Mingyang Yang, Yinghao Yu, Zeyu Zhang, Bohan Zhuang  
-\[[Paper](https://arxiv.org/abs/2511.20714)\]\[[Code](https://github.com/alibaba-damo-academy/Inferix)\]\[[HuggingFace](https://huggingface.co/papers/2511.20714)\]
-
-
 - **FlashAR: Efficient Post-Training Acceleration for Autoregressive Image Generation**  
 Junkang Zhou\*, Yefei He\*, Feng Chen\*, Weijie Wang, Bohan Zhuang  
 \[[Paper](https://arxiv.org/abs/2605.09430)\]\[[Project Page](https://lxazjk.github.io/FlashAR/)\]\[[GitHub](https://github.com/lxazjk/Emu3.5-FlashAR)\]
-
-
-- **ReCA: Multi-Shot Long Video Extrapolation via Recursive Context Allocation**  
-Akide Liu, Jinbo Xing, Chaojie Mao, Ye Li, Zeyu Zhang, Yefei He, Weijie Wang, Zihan Wang, Yu Liu, Gholamreza Haffari, Bohan Zhuang  
-\[[Paper](https://arxiv.org/abs/2605.26525)\]\[[Project Page](https://reca.vmv.re/)\]
-
-
-- **Agent-as-a-Router: Agentic Model Routing for Coding Tasks**  
-Pengfei Zhou, Zhiwei Tang, Yixing Ma, Jiasheng Tang, Yizeng Han, Zhenglin Wan, Fanqing Meng, Wei Wang, Bohan Zhuang, Wangbo Zhao, Yang You  
-\[[Paper](https://arxiv.org/abs/2606.22902)\]\[[Project Page](https://www.omnisource.cn/agent-as-a-router)\]\[[Code](https://github.com/LanceZPF/agent-as-a-router)\]  
-
-
-- **TriSplat: Simulation-Ready Feed-Forward 3D Scene Reconstruction**     
-Weijie Wang\*, Zimu Li\*, Jinchuan Shi, Zeyu Zhang, Botao Ye, Marc Pollefeys, Donny Y. Chen, Bohan Zhuang    
-\[[Paper](https://arxiv.org/abs/2605.26115)\]\[[Project Page](https://lhmd.top/trisplat/#interactive)\]\[[Code](https://github.com/ziplab/TriSplat)\]
 
 
 
@@ -115,13 +67,73 @@ Weijie Wang\*, Qihang Cao\*, Sensen Gao\*, Donny Y. Chen, Haofei Xu, Wenjing Bia
 \[[Paper](https://huggingface.co/papers/2604.14025)\]\[[Project Page](https://ff3d-survey.github.io)\]\[[GitHub](https://github.com/ziplab/Awesome-Feed-Forward-3D)\]
 
 
+- **K-Forcing: Joint Next-K-Token Decoding via Push-Forward Language Modeling**   
+Zhiwei Tang\*, Yuanyu He\*, Yizheng Han, Wangbo Zhao, Jiasheng Tang, Fan Wang, Bohan Zhuang    
+\[[Paper](https://arxiv.org/abs/2606.10820)\]\[[Code](https://github.com/alibaba-damo-academy/K-Forcing)\]\[[HuggingFace](https://huggingface.co/zwave/K-Forcing)\]
+
+
+- **Agent-as-a-Router: Agentic Model Routing for Coding Tasks**  
+Pengfei Zhou, Zhiwei Tang, Yixing Ma, Jiasheng Tang, Yizeng Han, Zhenglin Wan, Fanqing Meng, Wei Wang, Bohan Zhuang, Wangbo Zhao, Yang You  
+\[[Paper](https://arxiv.org/abs/2606.22902)\]\[[Project Page](https://www.omnisource.cn/agent-as-a-router)\]\[[Code](https://github.com/LanceZPF/agent-as-a-router)\]  
+
+
 
 
 ## 2027
 
+
+- **HLA: Expressive Hybrid Linear Attention via Chunk-Wise Dynamic Mixing**    
+Zhuokun Chen, Xi Lin, Xiyu Wu, Jiahao He, Jianfei Cai, Bohan Zhuang       
+\[[Paper](https://openreview.net/forum?id=wcksRsx1LM)\]\[[Project Page](https://caesarhhh.github.io/hla/)\]\[[Code](https://github.com/Caesarhhh/HLA_)\]  **ICLR 2027**
+
+
+- **HLA-WM: Hybrid Linear Attention for Long-Horizon Video World Models**   
+Zhuokun Chen, Feng Chen, Xi Lin, Xiyu Wu, Jiahao He, Jianfei Cai, Bohan Zhuang  
+\[[Paper](https://openreview.net/forum?id=LVhtPhBHbt)\]\[[Project Page](https://caesarhhh.github.io/hla-wm/)\]\[[Code](https://github.com/Caesarhhh/HLA_)\]  **ICLR 2027**
+
+
+- **Any Time, Any Space: A World-State-Centric Framework for Agentic Video Generation**  
+Weijie Wang\*, Haomin Zhang\*, Ye Li\*, Akide Liu, Zeyu Zhang, Haoyu Zhao, Yefei He, Donny Y. Chen, Feng Chen, Bohan Zhuang  
+\[[Paper](https://openreview.net/forum?id=vMypxbZHbc)\]\[[Project Page](https://lhmd.top/atas/)\]\[[Code](https://github.com/ziplab/ATAS)\]  **ICLR 2027**
+
+
+- **Latent Spatial Memory for Video World Models**  
+Weijie Wang\*, Haoyu Zhao\*, Yifan Yang, Feng Chen, Zeyu Zhang, Yefei He, Zicheng Duan, Donny Y. Chen, Yuqing Yang, Bohan Zhuang  
+\[[Paper](https://openreview.net/forum?id=sduHZ2U3Fx)\]\[[Project Page](https://microsoft.github.io/LatentSpatialMemory/)\]\[[Code](https://github.com/microsoft/LatentSpatialMemory)\]\[[HuggingFace](https://huggingface.co/papers/2606.09828)\]   **ICLR 2027**
+
+
+
+- **WorldOlympiad: Can Your World Model Survive a Triathlon?**  
+Yuke Zhao\*, Wangbo Zhao\*, Weijie Wang\*, Zeyu Zhang\*, Dakai An, Akide Liu, Yinghao Yu, Jiasheng Tang, Fan Wang, Wei Wang, Bohan Zhuang  
+\[[Paper](https://openreview.net/forum?id=GtdDqnEsW7)\]\[[Project Page](https://alibaba-damo-academy.github.io/WorldOlympiad/)\]\[[Code](https://github.com/alibaba-damo-academy/WorldOlympiad)\]\[[HuggingFace](https://huggingface.co/papers/2606.11129)\]   **ICLR 2027**
+
+
+
+- **TriSplat: Simulation-Ready Feed-Forward 3D Scene Reconstruction**     
+Weijie Wang\*, Zimu Li\*, Jinchuan Shi, Zeyu Zhang, Botao Ye, Marc Pollefeys, Donny Y. Chen, Bohan Zhuang    
+\[[Paper](https://openreview.net/forum?id=0AaiHNGPSg)\]\[[Project Page](https://lhmd.top/trisplat/#interactive)\]\[[Code](https://github.com/ziplab/TriSplat)\] **ICLR 2027**
+
+
+
+- **Gen-RSI: Recursive Self-Improvement of Physical Video Generators through World Proxies**  
+Akide Liu, Jinbo Xing, Chaojie Mao, Ye Li, Mingda Lin, Quanhao Li, Jialong Zuo, Ziyun Dai, Yubo Zhu, Kaixun Jiang, Xiaoxuan He, Weijie Wang, Kai Zhu, Yu Liu, Gholamreza Haffari, Bohan Zhuang  
+\[[Paper](https://openreview.net/forum?id=noC2O6ZFgM)\]\[[Project Page](https://gen-rsi.vmv.re/)\]  **ICLR 2027**
+
+
+- **Improving Generalization Robustness of Multimodal RLVR**    
+Pengfei Zhou, Zhiwei Tang, Chenrui Zhou, Lama Moukheiber, Yixing Ma, Bin Xu, Zhenglin Wan, Wangbo Zhao, Jiasheng Tang, Bohan Zhuang, Fan Wang, Yang You   
+\[[Paper](https://openreview.net/forum?id=yK1Eeu3BzU)\]\[[Project Page](https://rlvr-pirl.vercel.app/)\] **ICLR 2027**
+
+
+- **MieDB-100k: A Comprehensive Dataset for Medical Image Editing**   
+Yongfan Lai, Wen Qian, Bo Liu, Hongyan Li, Hao Luo, Fan Wang, Bohan Zhuang, Shenda Hong  
+\[[Paper](https://openreview.net/forum?id=l4WKoBGwxM)\]\[[Code](https://github.com/Raiiyf/MieDB-100k)\]  **ICLR 2027**
+
+
+
 - **ZipTok3D: High-Fidelity 3D Tokenization with Compact Token Prefixes**  
 Mingda Lin\*, Weijie Wang\*, Zeyu Zhang, Bowen Cui, Yefei He, Haoyu Zhao, Yuanyu He, Donny Y. Chen, Feng Chen, Bohan Zhuang  
-\[[Paper](https://arxiv.org/abs/2609.01740)\]\[[Project Page](https://forthloth.github.io/ziptok3d/)\]\[[GitHub](https://github.com/ziplab/ZipTok3D)\]  **AAAI 2027**
+\[[Paper](https://arxiv.org/abs/2609.01740)\]\[[Project Page](https://forthloth.github.io/ziptok3d/)\]\[[Code](https://github.com/ziplab/ZipTok3D)\]  **AAAI 2027**
 
 
 
@@ -199,6 +211,11 @@ Zeyu Zhang, Shuning Chang, Yuanyu He, Yizeng Han, Jiasheng Tang, Fan Wang, Bohan
 - **Motion Anything: Any to Motion Generation**  
 Zeyu Zhang, Yiran Wang, Wei Mao, Danning Li, Rui Zhao, Biao Wu, Zirui Song, Bohan Zhuang, Ian Reid, Richard Hartley  
 \[[Paper](https://arxiv.org/abs/2503.06955)\]\[[Project](https://steve-zeyu-zhang.github.io/MotionAnything/)\] **SIGGRAPH Asia 2026 Technical Communications**
+
+
+- **ReCA: Multi-Shot Long Video Extrapolation via Recursive Context Allocation**  
+Akide Liu, Jinbo Xing, Chaojie Mao, Ye Li, Zeyu Zhang, Yefei He, Weijie Wang, Zihan Wang, Yu Liu, Gholamreza Haffari, Bohan Zhuang  
+\[[Paper](https://arxiv.org/abs/2605.26525)\]\[[Project Page](https://reca.vmv.re/)\]
 
 
 
