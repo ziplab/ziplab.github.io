@@ -18,16 +18,6 @@ Zezi Zeng, Yuke Zhao, Muzhao Tian, Yifan Yang, Qi Dai, Bei Liu, Kai Qiu, Bohan Z
 \[[Paper](https://arxiv.org/abs/2612.02442)\]\[[Project Page](https://microsoft.github.io/FreeHand/)\]\[[Code](https://github.com/microsoft/FreeHand)\]
 
 
-- **MiniMax Sparse Attention**  
-Xunhao Lai, Weiqi Xu, Yufeng Yang, Qiaorui Chen, Yang Xu, Lunbin Zeng, Xiaolong Li, Haohai Sun, Haichao Zhu, Vito Zhang, Jinkai Hu, Jiayao Li, Rui Gao, Zekun Li, Songquan Zhu, Jingkai Zhou, Pengyu Zhao  
-\[[Paper](https://arxiv.org/abs/2606.13392)\]\[[Code](https://github.com/MiniMax-AI/MSA)\]\[[HuggingFace](https://huggingface.co/MiniMaxAI/MiniMax-M3)\]  
-  
-
-- **MiniMax Sparse Attention 2: Hardware-Efficient Long-Context Modeling at Frontier Scale**  
-Xunhao Lai, Vito Zhang, Yufeng Yang, Weiqi Xu, Xiaoyu He, Xiaolong Li, Yanxi Wu, Haichao Zhu, Qingliang Zhang, Da Chen, Zihang Ma, Xingyi Han, Yulong Ao, Songquan Zhu, Jinkai Hu, Zhaowu Pan, Zekun Li, Jiayao Li, Ziyao Ren, Simin Xiong, Jingkai Zhou, Haohai Sun, Pengyu Zhao  
-\[[Paper](https://arxiv.org/abs/2612.07395)\]  
-
-
 - **History Forcing: Distilling History-Dependent Continuations for Long-Horizon Video World Models**  
 Hangyi Kuang\*, Chengzhi Wang\*, Yefei He, Weijie Wang, Yuke Zhao, Zhuokun Chen, Zisu Huang, Yifan Yang, Xiaoxuan He, Feng Chen, Bohan Zhuang  
 \[[Paper](https://arxiv.org/abs/2611.02782)\]\[[Project Page](https://ziplab.co/History-Forcing-Project-Page/)\]\[[Code](https://github.com/ziplab/History-Forcing)\]
@@ -67,6 +57,7 @@ Weijie Wang\*, Qihang Cao\*, Sensen Gao\*, Donny Y. Chen, Haofei Xu, Wenjing Bia
 \[[Paper](https://huggingface.co/papers/2604.14025)\]\[[Project Page](https://ff3d-survey.github.io)\]\[[GitHub](https://github.com/ziplab/Awesome-Feed-Forward-3D)\]
 
 
+
 - **K-Forcing: Joint Next-K-Token Decoding via Push-Forward Language Modeling**   
 Zhiwei Tang\*, Yuanyu He\*, Yizheng Han, Wangbo Zhao, Jiasheng Tang, Fan Wang, Bohan Zhuang    
 \[[Paper](https://arxiv.org/abs/2606.10820)\]\[[Code](https://github.com/alibaba-damo-academy/K-Forcing)\]\[[HuggingFace](https://huggingface.co/zwave/K-Forcing)\]
@@ -74,7 +65,17 @@ Zhiwei Tang\*, Yuanyu He\*, Yizheng Han, Wangbo Zhao, Jiasheng Tang, Fan Wang, B
 
 - **Agent-as-a-Router: Agentic Model Routing for Coding Tasks**  
 Pengfei Zhou, Zhiwei Tang, Yixing Ma, Jiasheng Tang, Yizeng Han, Zhenglin Wan, Fanqing Meng, Wei Wang, Bohan Zhuang, Wangbo Zhao, Yang You  
-\[[Paper](https://arxiv.org/abs/2606.22902)\]\[[Project Page](https://www.omnisource.cn/agent-as-a-router)\]\[[Code](https://github.com/LanceZPF/agent-as-a-router)\]  
+\[[Paper](https://arxiv.org/abs/2606.22902)\]\[[Project Page](https://www.omnisource.cn/agent-as-a-router)\]\[[Code](https://github.com/LanceZPF/agent-as-a-router)\]
+
+
+- **MiniMax Sparse Attention**  
+Xunhao Lai, Weiqi Xu, Yufeng Yang, Qiaorui Chen, Yang Xu, Lunbin Zeng, Xiaolong Li, Haohai Sun, Haichao Zhu, Vito Zhang, Jinkai Hu, Jiayao Li, Rui Gao, Zekun Li, Songquan Zhu, Jingkai Zhou, Pengyu Zhao  
+\[[Paper](https://arxiv.org/abs/2606.13392)\]\[[Code](https://github.com/MiniMax-AI/MSA)\]\[[HuggingFace](https://huggingface.co/MiniMaxAI/MiniMax-M3)\]  
+  
+
+- **MiniMax Sparse Attention 2: Hardware-Efficient Long-Context Modeling at Frontier Scale**  
+Xunhao Lai, Vito Zhang, Yufeng Yang, Weiqi Xu, Xiaoyu He, Xiaolong Li, Yanxi Wu, Haichao Zhu, Qingliang Zhang, Da Chen, Zihang Ma, Xingyi Han, Yulong Ao, Songquan Zhu, Jinkai Hu, Zhaowu Pan, Zekun Li, Jiayao Li, Ziyao Ren, Simin Xiong, Jingkai Zhou, Haohai Sun, Pengyu Zhao  
+\[[Paper](https://arxiv.org/abs/2612.07395)\]  
 
 
 
