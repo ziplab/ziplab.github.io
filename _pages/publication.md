@@ -52,12 +52,6 @@ Junkang Zhou\*, Yefei He\*, Feng Chen\*, Weijie Wang, Bohan Zhuang
 
 
 
-- **Feed-Forward 3D Scene Modeling: A Problem-Driven Perspective**   
-Weijie Wang\*, Qihang Cao\*, Sensen Gao\*, Donny Y. Chen, Haofei Xu, Wenjing Bian, Songyou Peng, Tat-Jen Cham, Chuanxia Zheng, Andreas Geiger, Jianfei Cai, Jia-Wang Bian, Bohan Zhuang  
-\[[Paper](https://huggingface.co/papers/2604.14025)\]\[[Project Page](https://ff3d-survey.github.io)\]\[[GitHub](https://github.com/ziplab/Awesome-Feed-Forward-3D)\]
-
-
-
 - **K-Forcing: Joint Next-K-Token Decoding via Push-Forward Language Modeling**   
 Zhiwei Tang\*, Yuanyu He\*, Yizheng Han, Wangbo Zhao, Jiasheng Tang, Fan Wang, Bohan Zhuang    
 \[[Paper](https://arxiv.org/abs/2606.10820)\]\[[Code](https://github.com/alibaba-damo-academy/K-Forcing)\]\[[HuggingFace](https://huggingface.co/zwave/K-Forcing)\]
@@ -66,6 +60,19 @@ Zhiwei Tang\*, Yuanyu He\*, Yizheng Han, Wangbo Zhao, Jiasheng Tang, Fan Wang, B
 - **Agent-as-a-Router: Agentic Model Routing for Coding Tasks**  
 Pengfei Zhou, Zhiwei Tang, Yixing Ma, Jiasheng Tang, Yizeng Han, Zhenglin Wan, Fanqing Meng, Wei Wang, Bohan Zhuang, Wangbo Zhao, Yang You  
 \[[Paper](https://arxiv.org/abs/2606.22902)\]\[[Project Page](https://www.omnisource.cn/agent-as-a-router)\]\[[Code](https://github.com/LanceZPF/agent-as-a-router)\]
+
+
+
+- **Feed-Forward 3D Scene Modeling: A Problem-Driven Perspective**   
+Weijie Wang\*, Qihang Cao\*, Sensen Gao\*, Donny Y. Chen, Haofei Xu, Wenjing Bian, Songyou Peng, Tat-Jen Cham, Chuanxia Zheng, Andreas Geiger, Jianfei Cai, Jia-Wang Bian, Bohan Zhuang  
+\[[Paper](https://huggingface.co/papers/2604.14025)\]\[[Project Page](https://ff3d-survey.github.io)\]\[[GitHub](https://github.com/ziplab/Awesome-Feed-Forward-3D)\]
+
+
+
+- **ZPressor++: Adaptive Bottleneck-Aware Compression for Scalable Feed-Forward NVS**  
+Weijie Wang, Donny Y. Chen, Zeyu Zhang, Duochao Shi, Akide Liu, Biao Wu, Jianfei Cai, Bohan Zhuang  
+\[[Paper](https://arxiv.org/abs/2612.38455)\]\[[Project Page](https://lhmd.top/zpressorpp/)\]\[[Code](https://github.com/ziplab/ZPressor)\]
+
 
 
 - **MiniMax Sparse Attention**  
