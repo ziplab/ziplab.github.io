@@ -141,7 +141,13 @@ Yongfan Lai, Wen Qian, Bo Liu, Hongyan Li, Hao Luo, Fan Wang, Bohan Zhuang, Shen
 
 - **ZipTok3D: High-Fidelity 3D Tokenization with Compact Token Prefixes**  
 Mingda Lin\*, Weijie Wang\*, Zeyu Zhang, Bowen Cui, Yefei He, Haoyu Zhao, Yuanyu He, Donny Y. Chen, Feng Chen, Bohan Zhuang  
-\[[Paper](https://arxiv.org/abs/2609.01740)\]\[[Project Page](https://forthloth.github.io/ziptok3d/)\]\[[Code](https://github.com/ziplab/ZipTok3D)\]  **AAAI 2027**
+\[[Paper](https://arxiv.org/abs/2609.01740)\]\[[Project Page](https://forthloth.github.io/ziptok3d/)\]\[[Code](https://github.com/ziplab/ZipTok3D)\]  **AAAI 2027** **(**<font color="red"><b>Oral</b></font>**)**
+
+
+- **LongVLM++: Structure-Aware Hierarchical Compression for Long Video Understanding**  
+Yulu Zhou, Sihao Lin, Yifan Ge, Mingfei Han, Xiaojun Chang, Bohan Zhuang   
+\[[Paper](https://www.computer.org/csdl/journal/tp/5555/01/11862076/2mtcimrPRq8)\]  **TPAMI 2027**
+
 
 
 
