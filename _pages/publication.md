@@ -63,11 +63,6 @@ Pengfei Zhou, Zhiwei Tang, Yixing Ma, Jiasheng Tang, Yizeng Han, Zhenglin Wan, F
 
 
 
-- **Feed-Forward 3D Scene Modeling: A Problem-Driven Perspective**   
-Weijie Wang\*, Qihang Cao\*, Sensen Gao\*, Donny Y. Chen, Haofei Xu, Wenjing Bian, Songyou Peng, Tat-Jen Cham, Chuanxia Zheng, Andreas Geiger, Jianfei Cai, Jia-Wang Bian, Bohan Zhuang  
-\[[Paper](https://huggingface.co/papers/2604.14025)\]\[[Project Page](https://ff3d-survey.github.io)\]\[[GitHub](https://github.com/ziplab/Awesome-Feed-Forward-3D)\]
-
-
 
 - **ZPressor++: Adaptive Bottleneck-Aware Compression for Scalable Feed-Forward NVS**  
 Weijie Wang, Donny Y. Chen, Zeyu Zhang, Duochao Shi, Akide Liu, Biao Wu, Jianfei Cai, Bohan Zhuang  
@@ -146,7 +141,12 @@ Mingda Lin\*, Weijie Wang\*, Zeyu Zhang, Bowen Cui, Yefei He, Haoyu Zhao, Yuanyu
 
 - **LongVLM++: Structure-Aware Hierarchical Compression for Long Video Understanding**  
 Yulu Zhou, Sihao Lin, Yifan Ge, Mingfei Han, Xiaojun Chang, Bohan Zhuang   
-\[[Paper](https://www.computer.org/csdl/journal/tp/5555/01/11862076/2mtcimrPRq8)\]  **TPAMI 2027**
+\[[Paper](https://ieeexplore.ieee.org/abstract/document/11862076)\]  **TPAMI 2027**
+
+
+- **Feed-Forward 3D Scene Modeling: A Problem-Driven Perspective**   
+Weijie Wang\*, Qihang Cao\*, Sensen Gao\*, Donny Y. Chen, Haofei Xu, Wenjing Bian, Songyou Peng, Tat-Jen Cham, Chuanxia Zheng, Andreas Geiger, Jianfei Cai, Jia-Wang Bian, Bohan Zhuang  
+\[[Paper](https://huggingface.co/papers/2604.14025)\]\[[Project Page](https://ff3d-survey.github.io)\]\[[GitHub](https://github.com/ziplab/Awesome-Feed-Forward-3D)\]  **IJCV 2027**
 
 
 
